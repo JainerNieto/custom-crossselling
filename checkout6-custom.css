@@ -1,0 +1,94 @@
+.suggestions{
+  display:none!important;
+}
+
+.custom-crossselling-container {
+  margin: 20px 0;
+  padding: 10px;
+  max-width: 320px;
+  background-color: #F2F2F2;
+}
+
+.crossselling-title {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 900;
+  font-style: italic;
+  color: #000;
+  margin-bottom: 12px;
+}
+
+.crossselling-card {
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.crossselling-link {
+  text-decoration: none !important;
+  color: inherit;
+  display: block;
+}
+
+.crossselling-img {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.crossselling-name {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.3;
+  margin: 0 0 8px 0;
+  height: 36px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.crossselling-prices {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.crossselling-price {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.crossselling-list-price {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #d93939;
+  text-decoration: line-through;
+}
+
+.crossselling-btn {
+  width: 100%;
+  background-color: #112b82; 
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 0px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.crossselling-btn:hover {
+  background-color: #0b1d5c;
+}
